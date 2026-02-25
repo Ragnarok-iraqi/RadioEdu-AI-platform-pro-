@@ -1,0 +1,7 @@
+{
+  "name": "RadioEdu AI Platform",
+  "description": "A sophisticated cloud-based medical imaging simulation and training platform for radiology technicians featuring PACS viewer, AI mentoring, and clinical case simulations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

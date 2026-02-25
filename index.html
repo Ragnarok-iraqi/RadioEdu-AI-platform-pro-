@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RadioEdu AI Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Tajawal:wght@400;500;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  
+  <!-- Global Polyfills & Legacy Support -->
+  <script>
+    window.global = window;
+    window.process = { env: { NODE_ENV: 'production' } };
+    window.__webpack_public_path__ = '/';
+  </script>
+
+  <!-- Cornerstone Core & Dependencies via CDN (Stable UMD Bundles) -->
+  <script src="https://cdn.jsdelivr.net/npm/dicom-parser@1.8.21/dist/dicomParser.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/cornerstone-core@2.6.1/dist/cornerstone.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/cornerstone-math@0.1.10/dist/cornerstoneMath.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/cornerstone-tools@6.0.10/dist/cornerstoneTools.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/cornerstone-wado-image-loader@4.13.2/dist/cornerstoneWADOImageLoader.min.js" crossorigin="anonymous"></script>
+
+  <style>
+    :root {
+      --primary-navy: #0A1628;
+      --primary-dark-blue: #1A2642;
+      --primary-teal: #1E3A5F;
+      --accent-cyan: #00D9FF;
+      --accent-green: #48BB78;
+      --background-dark: #0D1117;
+      --surface-dark: #161B22;
+      --surface-darker: #0D1117;
+      --border-gray: #30363D;
+    }
+    body {
+      font-family: 'Inter', 'Tajawal', sans-serif;
+      background-color: #050a14;
+      color: white;
+      margin: 0;
+      overflow-x: hidden;
+    }
+    [dir="rtl"] {
+      font-family: 'Tajawal', sans-serif;
+    }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #050a14; }
+    ::-webkit-scrollbar-thumb { background: #30363D; border-radius: 4px; }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.12.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "framer-motion": "https://esm.sh/framer-motion@^12.26.2",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "three": "https://esm.sh/three@0.173.0",
+    "gsap": "https://esm.sh/gsap@3.12.5",
+    "@react-three/fiber": "https://esm.sh/@react-three/fiber@9.0.0?external=react,react-dom,three",
+    "@react-three/drei": "https://esm.sh/@react-three/drei@10.0.0?external=react,react-dom,three,@react-three/fiber"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
