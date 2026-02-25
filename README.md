@@ -2,19 +2,29 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+# ☢️ RadioEdu AI | The Future of Clinical Radiology Education
+RadioEdu AI هي أول منصة تعليمية سريرية مدعومة بالذكاء الاصطناعي في المنطقة، مصممة خصيصاً لطلاب وتقنيي الأشعة. المنصة تحاكي بيئة غرفة الأشعة الحقيقية، وتقدم تجربة تدريبية تفاعلية تدمج بين الدقة الفيزيائية (kVp/mAs) والتشريح السريري.
 
-This contains everything you need to run your app locally.
+🚀 الرؤية
+سد الفجوة بين الدراسة النظرية الأكاديمية والممارسة السريرية الفعلية داخل المستشفيات. نحن لا نقدم مجرد أسئلة متعددة الاختيارات، بل نضع الطالب أمام لوحة تحكم إشعاعية كاملة ليتخذ قرارات حقيقية.
 
-View your app in AI Studio: https://ai.studio/apps/eaf78868-2694-4b32-90ea-73636a3bda28
+✨ الميزات الرئيسية (Beta V1)
+🖥️ غرفة الأشعة الافتراضية (Zero-Latency Rendering): استجابة فورية لصور الأشعة السينية (X-rays) دون أي تأخير، مع محاكاة دقيقة للوضعيات التشريحية.
 
-## Run Locally
+🤖 المراقب السريري الذكي (AI Clinical Monitor): نظام خبير يراقب قرارات الطالب (مثل اختيار زاوية الشعاع المركزي أو جرعة الإشعاع) ويقدم توبيخاً أو توجيهاً سريرياً فورياً مبنياً على المعايير الطبية.
 
-**Prerequisites:**  Node.js
+🏆 نظام الأكاديمية والتلعيب (Gamified Academy): نظام متقدم يحسب نقاط الخبرة (XP) ودقة التشخيص، مع لوحة شرف عالمية (Leaderboard) ونظام شارات حصرية (مثل شارة النخبة - Elite Badge).
 
+🔒 هيكلية مؤسسية آمنة: إدارة جلسات متطورة، وحفظ لحظي للبيانات السريرية عبر تقنيات لامركزية تضمن سرعة الأداء وسلامة البيانات.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+🏗️ المعمارية التقنية (Tech Stack)
+Frontend: React, Vite, TailwindCSS (Feature-Sliced Design)
+
+Backend & Database: Supabase (PostgreSQL, Auth, Storage)
+
+Delivery Network: Edge CDN (Optimized for Heavy Medical Assets)
+
+State Management: React Context API (Fetch-once, update-locally)
+
+🔐 الوصول للنسخة التجريبية (Beta Access)
+النسخة التجريبية الحالية (Beta V1) مغلقة ومتاحة حصرياً بنظام الدعوات لـ "النخبة المؤسسة" (Founding Elite) من الأكاديميين وخبراء الأشعة لغرض التقييم السريري واختبار الضغط قبل الإطلاق العام.
