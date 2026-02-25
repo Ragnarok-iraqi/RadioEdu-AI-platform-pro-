@@ -458,7 +458,7 @@ ${report.text}
 
               {/* Smart Recommendations */}
               <div className="col-span-1 bg-black/40 rounded-xl p-4 border border-white/5 flex flex-col">
-                <span className="text-xs font-bold text-gray-400 mb-2" dir="rtl">توصيات ذكية</span>
+                <span className="text-xs font-bold text-gray-400 mb-2" dir="rtl">الموجه الذكي</span>
                 <ul className="space-y-2 text-right flex-1 flex flex-col justify-center" dir="rtl">
                   {recommendations.map((rec, i) => (
                     <li key={i} className="text-[10px] text-cyan-300 bg-cyan-950/30 px-2 py-1.5 rounded border border-cyan-500/20">

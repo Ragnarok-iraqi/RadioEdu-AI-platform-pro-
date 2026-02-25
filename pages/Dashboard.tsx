@@ -8,6 +8,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
 import { getSupabase } from '../services/supabase';
 import { AIClinicalMonitor } from '../components/dashboard/AIClinicalMonitor';
+import { EliteBadge } from '../components/ui/EliteBadge';
 
 interface LeaderboardEntry {
   id: string;
@@ -15,6 +16,7 @@ interface LeaderboardEntry {
   xp_points: number;
   level: number;
   rank: number;
+  badge_type?: string;
 }
 
 // XP History data is now fetched from AuthContext
@@ -168,7 +170,10 @@ export const Dashboard: React.FC = () => {
                     {i + 1}
                   </div>
                   <div className="flex-1 min-w-0">
-                    <p className="text-xs font-bold truncate">{u.full_name}</p>
+                    <div className="flex items-center gap-1">
+                      <span className="text-xs font-bold truncate">{u.full_name}</span>
+                      {u.badge_type === 'elite' && <EliteBadge />}
+                    </div>
                     <p className="text-[9px] text-[#8B949E]">Lvl {u.level}</p>
                   </div>
                   <div className="text-right">

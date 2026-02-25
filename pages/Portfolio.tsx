@@ -7,6 +7,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
 import { getSupabase } from '../services/supabase';
 import { formatDistanceToNow } from 'date-fns';
+import { EliteBadge } from '../components/ui/EliteBadge';
 
 interface ActivityRecord {
   id: string;
@@ -28,6 +29,7 @@ interface LeaderboardEntry {
   xp_points: number;
   level: number;
   rank: number;
+  badge_type?: string;
 }
 
 const BADGE_CONFIG: Record<string, { label: string; icon: React.ReactNode; color: string; desc: string }> = {
@@ -271,7 +273,10 @@ export const Portfolio: React.FC = () => {
             </div>
             
             <div className="flex-1 text-center md:text-right">
-              <h1 className="text-4xl font-bold mb-2 print:text-black">{fullName}</h1>
+              <h1 className="text-4xl font-bold mb-2 print:text-black flex items-center justify-center md:justify-end gap-2">
+                {fullName}
+                {profile?.badge_type === 'elite' && <EliteBadge />}
+              </h1>
               <p className="text-[#8B949E] font-medium mb-3 print:text-gray-600">{t('level')} {currentLevel} • {currentLevel < 5 ? 'Novice' : currentLevel < 10 ? 'Intermediate' : 'Expert'}</p>
               <p className={`text-sm max-w-lg ml-auto ${bio ? 'text-gray-300 print:text-gray-800' : 'text-gray-500 italic print:text-gray-400'}`} dir="rtl">
                 {bio || 'لم يتم إضافة نبذة شخصية بعد...'}
@@ -531,7 +536,10 @@ export const Portfolio: React.FC = () => {
                                 {u.full_name?.substring(0, 2).toUpperCase()}
                               </div>
                               <div>
-                                <p className={`text-sm font-bold ${u.id === user?.id ? 'text-[#00D9FF]' : ''}`}>{u.full_name}</p>
+                                <p className={`text-sm font-bold flex items-center gap-1 ${u.id === user?.id ? 'text-[#00D9FF]' : ''}`}>
+                                  {u.full_name}
+                                  {u.badge_type === 'elite' && <EliteBadge />}
+                                </p>
                                 {u.id === user?.id && <span className="text-[8px] font-black text-[#00D9FF] uppercase">You</span>}
                               </div>
                             </div>

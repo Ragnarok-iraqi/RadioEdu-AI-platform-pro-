@@ -10,6 +10,7 @@ interface Profile {
   level: number;
   bio?: string | null;
   avatar_url?: string | null;
+  badge_type?: string | null;
 }
 
 interface UserStats {
@@ -65,7 +66,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       // Fetch profile
       const { data: profileData, error: profileError } = await supabase
         .from('profiles')
-        .select('id, full_name, role, xp_points, level, bio, avatar_url')
+        .select('id, full_name, role, xp_points, level, bio, avatar_url, badge_type')
         .eq('id', userId)
         .single();
       
