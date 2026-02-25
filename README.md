@@ -1,4 +1,4 @@
-# ☢️ RadioEdu AI - Landing Page
+# ☢️ RadioEdu AI platform pro 
 
 <div align="center">
 
