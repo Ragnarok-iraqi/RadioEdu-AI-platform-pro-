@@ -22,6 +22,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { LanguageProvider } from './context/LanguageContext';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { ProtectedRoute } from './components/ProtectedRoute';
+import { Analytics } from "@vercel/analytics/react";
 
 // Fix: Casting motion components to any to bypass environment-specific TypeScript errors
 const MotionDiv = motion.div as any;
@@ -115,6 +116,7 @@ const App: React.FC = () => {
       <LanguageProvider>
         <AppContent />
       </LanguageProvider>
+      <Analytics />
     </AuthProvider>
   );
 };
